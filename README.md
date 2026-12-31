@@ -1,5 +1,7 @@
 # BikeWave
 
+[Try the interactive planner / 在线体验](https://loaff123.github.io/bikewave/)
+
 On a fictional 865 m bike route, the current signals give riders an 8-second departure window in the weaker direction. Moving three signals by +5, −3 and +5 seconds doubles that window. One more second of bandwidth takes two more seconds of retiming.
 
 BikeWave finds the least total shift needed for each two-way departure width. It protects a continuous range of travel times on every leg, including combinations of fast and slow legs. Use it to compare fixed-time corridor designs and check a proposed offset plan before a detailed traffic study.
