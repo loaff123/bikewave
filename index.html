@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>BikeWave · Cycle signal coordination</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./style.css" />
+    <script type="module" src="./app.mjs"></script>
+  </head>
+  <body>
+    <header>
+      <div class="shell line">
+        <div class="brand">
+          <svg width="43" height="39" viewBox="0 0 44 40" aria-hidden="true">
+            <g
+              fill="none"
+              stroke="#c1f770"
+              stroke-width="2.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="10" cy="27" r="8" />
+              <circle cx="34" cy="27" r="8" />
+              <path d="M10 27l8-14 6 14H10m14 0 6-14m4 14L29 8h5M14 13h7" />
+            </g></svg
+          >BikeWave
+        </div>
+        <div class="actions">
+          <select id="sample" aria-label="Corridor"></select
+          ><button id="edit"></button><button id="lang"></button>
+        </div>
+      </div>
+    </header>
+    <main class="shell">
+      <div class="intro">
+        <div>
+          <p id="kicker"></p>
+          <h1 id="title"></h1>
+        </div>
+        <span id="meta"></span>
+      </div>
+      <div class="work">
+        <section class="control">
+          <label for="budget" id="budgetLabel"></label>
+          <div class="line"><b id="money"></b><button id="reset"></button></div>
+          <input type="range" min="0" id="budget" />
+          <p id="hint"></p>
+          <hr />
+          <h2 id="trade"></h2>
+          <div id="bars"></div>
+          <div id="bartext"></div>
+          <button id="next"></button>
+          <details id="detail">
+            <summary id="costlist"></summary>
+            <div id="costs" tabindex="0"></div>
+          </details>
+        </section>
+        <section class="plot">
+          <div class="line">
+            <h2 id="plotTitle"></h2>
+            <div class="switch"><button id="before"></button><button id="after"></button></div>
+          </div>
+          <div id="mode" role="status"></div>
+          <div id="stats" aria-live="polite"></div>
+          <div id="warning"></div>
+          <div id="chart" class="scroll" tabindex="0" role="region"></div>
+          <div id="legend"></div>
+          <p id="explain"></p>
+        </section>
+      </div>
+      <section class="audit">
+        <div class="line">
+          <h2 id="auditTitle"></h2>
+          <div class="actions">
+            <button id="input"></button><button id="results"></button><button id="csv"></button>
+          </div>
+        </div>
+        <form id="manual">
+          <label for="shifts" id="manualLabel"></label>
+          <input id="shifts" type="text" autocomplete="off" /><button id="apply"></button
+          ><span id="notice" role="alert"></span>
+        </form>
+        <p id="help"></p>
+        <div id="table" class="scroll" role="region" tabindex="0"></div>
+      </section>
+      <footer><span id="foot"></span> <a href="./LICENSE">MIT</a></footer>
+    </main>
+    <dialog id="dialog" aria-labelledby="editTitle">
+      <h2 id="editTitle"></h2>
+      <p id="schema"></p>
+      <details id="speedbox">
+        <summary id="speed"></summary>
+        <p id="speedHelp"></p>
+        <div class="actions">
+          <label id="min" for="slow"></label><input id="slow" value="15" inputmode="numeric" />
+          <label id="max" for="fast"></label><input id="fast" value="25" inputmode="numeric" />
+          <button id="convert"></button>
+        </div>
+        <p id="speedMsg" role="status"></p>
+      </details>
+      <label for="raw">JSON</label>
+      <textarea id="raw" rows="14" spellcheck="false"></textarea>
+      <div id="error" role="alert"></div>
+      <div class="actions"><button id="use"></button><button id="cancel"></button></div>
+    </dialog>
+  </body>
+</html>
